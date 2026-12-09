@@ -49,7 +49,7 @@ docker compose up -d criptonautas-featured-cover
 
 ## API
 
-- `POST /cover` with `Authorization: Bearer <COVER_TOKEN>` and JSON `{"category", "title", "format"}` → the image.
+- `POST /cover` with `Authorization: Bearer <COVER_TOKEN>` and JSON `{"category", "title", "format", "style"}` → the image.
   - `format` is `png` (default) or `webp`.
   - `style` is `article` (default: a `BLOG` pill and diagonal hatching), `community` (a `COMUNIDAD` pill and a grid) or `channel` (a blog tag's cover: no pill, the name as the title on one line at up to twice the size, and a violet hash in the slot). The pill sits left of the label, set the same way; a label that does not fit next to it returns `422`.
   - Category up to 30 characters, title up to 140 and 3 lines.
